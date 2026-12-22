@@ -1,0 +1,6 @@
+{
+  "name": "My Personal Dashboard",
+  "description": "All-in-one personal management dashboard for daily habits, finances, academics, goals, notes, and tasks stored locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
